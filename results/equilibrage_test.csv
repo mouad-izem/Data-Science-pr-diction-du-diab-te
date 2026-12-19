@@ -1,0 +1,6 @@
+Stratégie,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,faux_negatifs,faux_positifs
+Sans équilibrage,0.7078,0.66,0.6,0.5,0.5455,0.813,27,18
+Poids de classes,0.7338,0.7269,0.6032,0.7037,0.6496,0.8126,16,25
+Sur-échantillonnage aléatoire,0.7338,0.7269,0.6032,0.7037,0.6496,0.8156,16,25
+SMOTE,0.7078,0.6941,0.5738,0.6481,0.6087,0.8113,19,26
+Sous-échantillonnage aléatoire,0.7338,0.7311,0.6,0.7222,0.6555,0.8126,15,26

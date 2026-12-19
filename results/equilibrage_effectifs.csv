@@ -1,0 +1,5 @@
+Stratégie,Non diabétiques,Diabétiques,Total,% diabétiques
+Sans équilibrage,400,214,614,34.9
+Sur-échantillonnage aléatoire,400,400,800,50.0
+SMOTE,400,400,800,50.0
+Sous-échantillonnage aléatoire,214,214,428,50.0
